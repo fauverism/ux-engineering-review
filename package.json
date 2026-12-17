@@ -1,0 +1,17 @@
+{
+  "name": "ux-engineering-review",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Claude Code skill: review a running page or a pull request against the UX Engineering Field Guide checks.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "probe": "node scripts/probe.mjs",
+    "scan-diff": "node scripts/scan-diff.mjs"
+  },
+  "dependencies": {
+    "axe-core": "^4.10.0",
+    "playwright-core": "^1.50.0"
+  }
+}
